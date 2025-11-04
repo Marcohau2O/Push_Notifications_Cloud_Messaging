@@ -1,16 +1,12 @@
-# turismo_notificaciones
+# 🌴 Turismo Notificaciones
 
-A new Flutter project.
+Aplicación Flutter con:
+- Notificaciones locales (`flutter_local_notifications`)
+- Integración Firebase Cloud Messaging (FCM)
+- Manejo de estado con Riverpod
+- Ejemplo de notificaciones con imágenes (Big Picture)
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Ejecución local
+```bash
+flutter pub get
+flutter run
